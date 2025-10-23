@@ -1,0 +1,24 @@
+main {
+  height: 100vh;
+  background-image: url(../images/bg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.transparent {
+  background-color: transparent;
+}
+
+.test {
+  backdrop-filter: blur(10px);
+}
+
+.Sup {
+  transition: all 0.3s;
+}
+
+.Sup:hover {
+  color: rgb(255, 143, 52) !important;
+  text-decoration: underline !important;
+}
